@@ -61,7 +61,7 @@ Pasadena, MD area
 
 ## Technical Skills
 
-### Programming & Automation
+### Programming and Automation
 - **PowerShell** (Expert): DSC, automation scripts, build agent provisioning
 - **Bash** (Advanced): Linux administration, scripting
 - **Python** (Intermediate): Lite scripting, automation
@@ -73,7 +73,7 @@ Pasadena, MD area
 - **Vagrant, Packer** (Proficient): Dev/prod image building
 - **PowerShell DSC** (Advanced): Windows configuration management
 
-### Cloud & Virtualization
+### Cloud and Virtualization
 - **Azure** (Expert - multiple certifications): Administration, DevOps, architecture
 - **AWS** (Working knowledge): EC2, VPC, IAM
 - **VMware ESXi 6.0/6.7** (Expert): vCenter, HA, vMotion
@@ -83,7 +83,7 @@ Pasadena, MD area
 
 ### Windows Infrastructure
 - **Windows Server** 2019, 2016, 2012 R2 (Expert)
-- **Microsoft 365 Admin & Exchange** (Expert)
+- **Microsoft 365 Admin and Exchange** (Expert)
 - **SCCM / System Center** (Advanced)
 - **Intune** (Proficient)
 - **Active Directory / Group Policy** (Expert)
@@ -103,7 +103,7 @@ Pasadena, MD area
 - **DNS/DHCP:** BIND, Windows DNS
 - **Monitoring:** Grafana, PRTG, 365 monitoring solutions
 
-### Backup & Recovery
+### Backup and Recovery
 - **Veeam** (Expert)
 - **Commvault** (Proficient)
 - **Data recovery/forensics:** FTK

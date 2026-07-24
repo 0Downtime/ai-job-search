@@ -11,7 +11,6 @@ The site: query templates below are the WebSearch fallback.
 
 Primary:
 - **linkedin.com/jobs** - LinkedIn job listings (filter: United States / Remote); covered by linkedin-search CLI
-- **seek.com.au** - N/A (US market)
 - **indeed.com** - major US job board (WebSearch fallback)
 - **usa.jobs** - federal government jobs
 
@@ -19,8 +18,6 @@ Secondary (company career pages via Google):
 - Direct Google searches with site: filters for known target companies
 
 ## Query Categories
-
-Queries are grouped by priority. Each query should be combined with location terms where the site supports it.
 
 ### Priority 1: Cloud Platform / DevOps Engineering
 
@@ -36,8 +33,6 @@ site:linkedin.com/jobs "Infrastructure Engineer" "$200,000"
 
 ### Priority 2: Infrastructure as Code / Automation
 
-These match domain expertise in IaC and automation.
-
 ```
 site:linkedin.com/jobs "Terraform Engineer" "Remote" OR "United States"
 site:linkedin.com/jobs "Infrastructure as Code" "Azure"
@@ -47,8 +42,6 @@ site:linkedin.com/jobs "Automation Engineer" "PowerShell" "Remote"
 
 ### Priority 3: Cloud Security / Zero-Trust Architecture
 
-Adjacent roles leveraging security expertise.
-
 ```
 site:linkedin.com/jobs "Cloud Security Engineer" "Azure"
 site:linkedin.com/jobs "DevSecOps Engineer" "Remote"
@@ -57,8 +50,6 @@ site:linkedin.com/jobs "Security Architect" "NIST"
 ```
 
 ### Priority 4: Senior IT Leadership / Management
-
-Wider net for leadership roles.
 
 ```
 site:linkedin.com/jobs "Director of Cloud Engineering" "Remote"
