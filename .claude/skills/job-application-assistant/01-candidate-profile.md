@@ -4,61 +4,117 @@ framework_version: 1.0.0
 
 # Candidate Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all sections will be filled with your actual information -->
-
 ## Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_ADDRESS]
-- **Phone:** [YOUR_PHONE]
-- **Email:** [YOUR_EMAIL]
-- **LinkedIn:** [YOUR_LINKEDIN_URL]
-- **GitHub:** [YOUR_GITHUB_URL]
-- **Languages:** [YOUR_LANGUAGES with proficiency levels]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
+- **Name:** Christopher Brien
+- **Location:** Pasadena, Maryland, United States (21122)
+- **Phone:** 410-562-9545
+- **Email:** chris@christopherbrien.com
+- **Website:** christopherbrien.com
+- **LinkedIn:** linkedin.com/in/christopherbrien
+- **GitHub:** github.com/0Downtime
+- **Languages:** English (native)
+- **Status:** Employed (Senior Cloud Platform Engineer at CPower), open to new opportunities
+- **Constraints:** DC/Baltimore metro area; open to remote roles nationwide. Minimum $200k total compensation.
 
 ## Education
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| [DEGREE] | [YEARS] | [INSTITUTION] | [TOPICS] |
+| Bachelors in Information Technology | 2009-2013 | Towson University | Info Systems Security, System Architecture, Scripting, Java, IT Capstone |
+| Associates in Information Security | 2009-2011 | Anne Arundel Community College | Cisco Networking 1-4, Linux Scripting, Digital Forensics, Hardening Infrastructure |
 
 ## Professional Experience
 
-### [JOB_TITLE] - [COMPANY] ([START] - [END])
-[LOCATION]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_1]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_2]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_3]
+### Senior Cloud Platform Engineer - CPower (Jan 2015 - Present)
+Pasadena, MD area
+- Lead cloud transformation to Azure using IaC (Terraform, Ansible, Packer) and DevOps practices
+- Supervise team of engineers; tech lead for 200+ VMware/Azure Windows and Linux servers across multiple data centers
+- Maintain 24/7/365 Energy ISO dispatch operations with five-nines (99.999%) SLA
+- Completed five IT infrastructure integrations from corporate acquisitions
+- Three office moves with infrastructure refresh; three PBX migrations (physical to SfB to Teams)
+- Implemented zero-trust security model: Palo Alto next-gen firewall, Cylance AV, 2FA, NIST CSF
+- Management of Information Security: risk mitigation, intrusion detection, incident management
+- Principle Communications Engineer: Microsoft 365, email, video conferencing, VoIP infrastructure
+- Designed and deployed public cloud migration from private datacenter with advanced security controls
 
-<!-- Add more roles as needed -->
+### Network Administrator - Netacom (ISP and MSP) (Nov 2013 - 2015)
+- Maintained 75+ small/medium business networks: workstations, servers, routers, switches, VoIP, internet circuits
+- Configured and deployed VoIP PBX systems and network equipment
+- Specialty in supporting Radiology/Medical systems (RIS, PACS, Merge, eRAD products)
+- Onsite client support and helpdesk
+
+### IT Intern - Anne Arundel County (2013)
+- Researched cloud technologies and platforms (AWS, Azure)
+- Worked with sys admins in VMware environment
+- Presented reports to Chiefs of Staff; organized teleconferences with cloud providers
+
+### Owner / Contractor - Arnold Computers (2008-2013)
+- Ran own IT business for 4+ years serving hundreds of clients
+- Computer and network troubleshooting for residential and small commercial environments
 
 ## Independent Projects
-<!-- Projects outside of employment: freelance, open source, personal -->
-- **[PROJECT_NAME]**: [DESCRIPTION]
+- **azuredevops-buildagents:** Self-hosted Azure DevOps build agent provisioning with PowerShell automation
+- **Handy:** Free, open-source, offline speech-to-text application
+- **syncfactors:** .NET automation for syncing SAP SuccessFactors worker data into on-premises AD
+- **Equinox:** Dynamic wallpaper creation for macOS
+- **hermes-agent / hermes-desktop:** AI agent framework contributions
 
 ## Technical Skills
 
-### Programming & ML
-- **[LANGUAGE]** ([PROFICIENCY]): [FRAMEWORKS_AND_LIBRARIES]
-- [OTHER_SKILLS]
+### Programming & Automation
+- **PowerShell** (Expert): DSC, automation scripts, build agent provisioning
+- **Bash** (Advanced): Linux administration, scripting
+- **Python** (Intermediate): Lite scripting, automation
+- **YAML/JSON** (Expert): Terraform, Ansible, CI/CD pipelines
 
-### Domain Expertise
-- [DOMAIN_1]
-- [DOMAIN_2]
+### Infrastructure as Code
+- **Terraform** (Expert - HashiCorp certified): AWS, Azure, vSphere providers
+- **Ansible** (Advanced): Configuration management, Kubernetes deployments
+- **Vagrant, Packer** (Proficient): Dev/prod image building
+- **PowerShell DSC** (Advanced): Windows configuration management
 
-### Software & Tools
-- [TOOL_LIST]
+### Cloud & Virtualization
+- **Azure** (Expert - multiple certifications): Administration, DevOps, architecture
+- **AWS** (Working knowledge): EC2, VPC, IAM
+- **VMware ESXi 6.0/6.7** (Expert): vCenter, HA, vMotion
+- **Hyper-V** (Proficient)
+- **Docker, Kubernetes** (Advanced): Home lab k8s cluster with Terraform/Ansible
+- **Proxmox** (Home lab)
 
-## Publications
-<!-- List peer-reviewed publications, if any -->
-1. [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL]. [DOI_LINK]
+### Windows Infrastructure
+- **Windows Server** 2019, 2016, 2012 R2 (Expert)
+- **Microsoft 365 Admin & Exchange** (Expert)
+- **SCCM / System Center** (Advanced)
+- **Intune** (Proficient)
+- **Active Directory / Group Policy** (Expert)
 
-## Awards
-- [AWARD] - [EVENT] ([YEAR])
+### Security
+- **NIST CSF implementation** (Production experience)
+- **Palo Alto / PfSense firewalls** (Expert)
+- **Zero-trust architecture** (Implemented at CPower)
+- **CompTIA Security+ certified**
+- **Kali / pen-testing** (Home lab)
+- **Citrix ADC** (Working knowledge)
+
+### Networking
+- **Cisco CCNA trained** (Networking Academy 1-4)
+- **Aruba Networks, Cisco APs** (Proficient)
+- **VoIP:** Polycom, Skype for Business, MS Teams
+- **DNS/DHCP:** BIND, Windows DNS
+- **Monitoring:** Grafana, PRTG, 365 monitoring solutions
+
+### Backup & Recovery
+- **Veeam** (Expert)
+- **Commvault** (Proficient)
+- **Data recovery/forensics:** FTK
+
+## Certifications
+1. HashiCorp Terraform Associate (Aug 2021)
+2. Microsoft Certified: DevOps Engineer Expert (May 2022)
+3. Microsoft Certified: Azure Administrator Associate (May 2021)
+4. Microsoft Certified: Azure Fundamentals (May 2021)
+5. CompTIA Security+ (Jan 2010)
+6. CCNA Academy (Cisco Networking Academy 1-4)
 
 ## References
-- [NAME], [TITLE], [COMPANY] ([EMAIL], [PHONE])
-
-More references available upon request.
+Available upon request.

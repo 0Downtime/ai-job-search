@@ -4,51 +4,40 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
+## Work Style
+- **Pragmatic builder:** Prefers hands-on problem-solving over theoretical planning. "Building pragmatic cloud infrastructure through operational tooling" (GitHub bio).
+- **Lead by doing:** Comfortable both writing Terraform modules and directing a team of engineers. Does not delegate work he would not do himself.
+- **Calm under pressure:** Maintained five-nines (99.999%) SLA in 24/7/365 energy dispatch operations. Thrives in high-stakes environments where downtime has real-world consequences.
+- **Self-directed learner:** Built home lab with Kubernetes, Terraform, Ansible, Proxmox, Grafana, Home Assistant. Certifications are self-driven, not employer-mandated.
 
-## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+## Strengths
+- Infrastructure architecture and cloud migration strategy
+- Automation-first mindset (IaC, CI/CD, configuration management)
+- Cross-domain expertise: cloud, security, networking, Windows/Linux, communications
+- Team leadership and mentorship
+- Vendor management and acquisition integration (5 corporate acquisitions integrated)
+- Communication: can translate technical concepts for executives (presented to Chiefs of Staff)
 
-## Core Behavioral Drives
+## Growth Areas
+- Public speaking and conference presentations (not yet pursued)
+- Deep Kubernetes production experience (strong home lab, limited enterprise production)
+- Open-source contributions (active on GitHub but not yet a recognized OSS maintainer)
 
-| Drive | Level | Meaning |
-|-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+## Ideal Work Environment
+- High autonomy with clear objectives
+- Teams that value operational excellence and automation
+- Environments where security is built-in, not bolted-on
+- Mix of strategic planning and hands-on implementation
+- Organization that appreciates continuous learning and certification
 
-## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+## What Energizes
+- Greenfield cloud architecture and IaC projects
+- Solving complex infrastructure problems with elegant automation
+- Building systems that are resilient by design (five-nines experience)
+- Learning new technologies and applying them immediately in home lab
 
-## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
-
-## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
-
-## Mapping to Job Posting Language
-
-When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
-
-When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
-
-## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
-
-## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+## What Drains
+- Repetitive manual tasks that should be automated
+- Bureaucratic change-management processes that slow delivery without adding value
+- Roles limited to a single technology stack with no cloud exposure
+- Pure management roles with no technical involvement
